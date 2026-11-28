@@ -278,6 +278,13 @@
     .cartao .placa { width: 100%; margin-top: 1.2rem; font-size: 1.25rem; min-height: 3.6rem; }
     .cartao .depois { margin: 0.8rem 0 0; font-size: 0.95rem; color: var(--tinta-2); }
     .aluno { margin: 1rem 0 0; padding-top: 1rem; border-top: 1px solid var(--linha); font-weight: 700; font-size: 1rem; }
+    .replay { background: var(--tinta); color: var(--branco); padding-block: clamp(2.5rem, 6vw, 4rem); }
+    .replay h2 { color: var(--branco); margin-top: 0; }
+    .replay p { color: #d9dbe0; }
+    .replay a:not(.placa) { color: #9cc2ff; }
+    .replay .video { position: relative; aspect-ratio: 16 / 9; width: 100%; max-width: 56rem; margin: 1.2rem 0 1.4rem; border-radius: var(--raio); overflow: hidden; background: #000; }
+    .replay .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .replay .acao small { color: #c4c7cd; }
     .garantia { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; margin-top: 0.4rem; }
     .selo { margin: 0; display: grid; place-items: center; width: 4.6rem; height: 4.6rem; border: 3px solid var(--verde); border-radius: 50%; text-align: center; font-weight: 800; line-height: 1; color: var(--branco); }
     .selo b { display: block; font-size: 1.6rem; letter-spacing: -0.03em; }
@@ -375,6 +382,20 @@
             <div><dt>Garantia</dt><dd>15 dias</dd></div>
           </dl>
           <a class="placa" href="https://pay.hotmart.com/M108602146Y?off=od86co7g">Quero entrar na Turma 1</a>
+        </div>
+      </div>
+    </section>
+    <section class="secao replay" id="aula" aria-labelledby="aula-titulo">
+      <div class="miolo">
+        <h2 id="aula-titulo">A aula de quinta, só o filé</h2>
+        <p>A aula de 26/11 em 28 minutos, sem a espera e sem as pausas do ao vivo: a rede do escritório montada do zero, o defeito do DNS e, no final, tudo o que vem no NOC.</p>
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/2W15o_YoK_s?rel=0" title="Só o filé da aula de 26/11" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p>Guia do laboratório com todos os comandos: <a href="/aula/guia-lab-26-11.pdf?v=2">baixar o PDF</a>.</p>
+        <div class="acao">
+          <a class="placa" href="https://pay.hotmart.com/M108602146Y?off=od86co7g">Quero entrar na Turma 1</a>
+          <small>Inscrições até terça, 01/12, às 23h59.</small>
         </div>
       </div>
     </section>
